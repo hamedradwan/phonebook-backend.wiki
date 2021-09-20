@@ -7,7 +7,7 @@ https://phonebook-be.herokuapp.com/api
 
 ## Authentication
 
-Sal API uses [JWT](https://jwt.io/) Bearer token to authenticate requests. You can use either `/register` or `/login` endpoint to get a valid token.
+Phonebook API uses [JWT](https://jwt.io/) Bearer token to authenticate requests. You can use either `/register` or `/login` endpoint to get a valid token.
 
 ## Endpoints
 
